@@ -1,4 +1,4 @@
 dependencies {
     implementation(libs.ouro.hx)
-    implementation("bot.ouro.ui:ouro-actions:0.23.4")
+    implementation("bot.ouro.ui:ouro-actions:0.23.5")
 }

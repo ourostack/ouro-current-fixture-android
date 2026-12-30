@@ -1,5 +1,5 @@
 [versions]
-ouro = "0.23.4"
+ouro = "0.23.5"
 
 [libraries]
 ouro-hx = { module = "bot.ouro.ui:ouro-hx", version.ref = "ouro" }
